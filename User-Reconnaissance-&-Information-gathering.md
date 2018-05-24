@@ -4,7 +4,7 @@ This module's purpose is to gather information about Facebook users with public 
 
 ## How to use
 
-* Execute: `pip install requirements.txt`
+* Execute: `pip install -r requirements.txt`
 * Download [chromedriver](http://chromedriver.chromium.org/downloads)
 * Facebook login: can be achieved either by filling in your information when prompted to or by creating a file `facebook_credentials.txt` (which is ignored in the repository) with the following format (space separated or in 2 separate rows):
 `emailusedforfacebook@email.com facebookpassword`
