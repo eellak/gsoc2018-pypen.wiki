@@ -31,4 +31,4 @@ Example
 * Parsing of the HTML code with [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/). We extract the fields we need by searching for the `<div>` classes in which they belong
 * Aggregation of the data per user in `output.json`
 * Wordlist generation per user, results saved in the respective subdir
-* Password cracking with [JohnTheRipper](http://www.openwall.com/john/) according to our settings (rules, wordlist etc), output save in `cracked_password.txt`
+* Password cracking with [JohnTheRipper](http://www.openwall.com/john/) according to our settings (rules, wordlist etc), output saved in `cracked_password.txt`
